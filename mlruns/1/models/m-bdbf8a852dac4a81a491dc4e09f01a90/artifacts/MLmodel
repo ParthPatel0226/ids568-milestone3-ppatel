@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/parth/ids568-milestone3-ppatel/mlruns/1/models/m-bdbf8a852dac4a81a491dc4e09f01a90/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.0
+model_id: m-bdbf8a852dac4a81a491dc4e09f01a90
+model_size_bytes: 996
+model_uuid: m-bdbf8a852dac4a81a491dc4e09f01a90
+prompts: null
+run_id: 5b915298c3f84f3a8c05b9bb6c1305ca
+utc_time_created: '2026-03-03 07:57:44.948941'
